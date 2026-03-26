@@ -1,0 +1,7 @@
+{
+  "name": "Favori Fındık E-Ticaret",
+  "description": "Favori Fındık - Ordu'nun en taze ve kaliteli fındıklarını dünyaya ulaştıran modern e-ticaret platformu.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
